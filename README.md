@@ -6,13 +6,13 @@
 
 1인칭 공포 로그라이트 **FOR THOSE WHO FOLLOW**의 25층 테스트 빌드입니다. 25층에서 새벽의 종자를 찾아 1층의 문을 열어 주세요. 올라갈 때 혼자였던 승강기에는 돌아올 때 몇 명이 타고 있을까요?
 
-**[Windows 64비트 테스트 빌드 다운로드](https://github.com/CurlyR/ForThoseWhoFollow/releases/download/v0.7.0/ForThoseWhoFollow-Win64.zip)** · [업데이트 내역](https://github.com/CurlyR/ForThoseWhoFollow/releases)
+**[Windows 64비트 테스트 빌드 다운로드](https://github.com/CurlyR/ForThoseWhoFollow/releases/download/v0.7.1/ForThoseWhoFollow-Win64.zip)** · [업데이트 내역](https://github.com/CurlyR/ForThoseWhoFollow/releases)
 
 시작 화면 하단과 환경 설정에서 **한국어 · English · 日本語**를 선택할 수 있습니다.
 
-**English**  Extract the whole archive, run `ForThoseWhoFollow.exe` and choose English on the title screen. Reach floor 25 and bring the seed home. Use Tab in Inheritance to buy express passes in order after visiting each stop.
+**English**  Extract the whole archive, run `ForThoseWhoFollow.exe` and choose English on the title screen. Reach floor 25 and bring the seed home. Use Tab in Inheritance to buy express passes in order after visiting each stop. The last pass is for 23F. A 24F pass converts to 23F and a 25F pass returns 10 points. You can still resume a trip on 24F or 25F.
 
-**日本語**  ZIPをすべて展開し、`ForThoseWhoFollow.exe` を起動してください。タイトル画面下部で日本語を選べます。25階で種を見つけ、1階に持ち帰ってください。「記憶の継承」で Tab を押すと、到達した階の直通許可を順番に解放できます。
+**日本語**  ZIPをすべて展開し、`ForThoseWhoFollow.exe` を起動してください。タイトル画面下部で日本語を選べます。25階で種を見つけ、1階に持ち帰ってください。「記憶の継承」で Tab を押すと、到達した階の直通許可を順番に解放できます。直通は23階までです。旧24階の許可は23階用に切り替わり、25階の許可は記憶10点が戻ります。24・25階で中断した探索はそのまま再開できます。
 
 ## 시작하기
 
@@ -45,7 +45,9 @@ ZIP을 모두 풀고 `ForThoseWhoFollow/ForThoseWhoFollow.exe`를 실행하세�
 
 ### 직행 허가와 이어하기
 
-직행 허가는 **3 → 6 → 9 → 12 → 15 → 18 → 21 → 24 → 25층** 순서로 구매합니다. 해당 층에 직접 도달했고 앞의 허가를 모두 샀을 때만 열립니다. 첫 허가는 2점, 이후 한 단계마다 1점씩 더 들어 총 54점입니다. 사망 후 새 탐사자의 탑승표에는 가장 높은 허가 층이 먼저 표시됩니다.
+직행 허가는 **3 → 6 → 9 → 12 → 15 → 18 → 21 → 23층** 순서로 구매합니다. 해당 층에 직접 도달했고 앞의 허가를 모두 샀을 때만 열립니다. 첫 허가는 2점, 이후 한 단계마다 1점씩 더 들어 총 44점입니다. 사망 후 새 탐사자의 탑승표에는 가장 높은 허가 층이 먼저 표시됩니다.
+
+새 탐사자는 23층까지만 직행할 수 있습니다. 24층과 25층은 직접 올라가세요. 기존 24층 허가는 23층 허가로 바뀌고, 25층 허가를 샀다면 기억 10점을 돌려받습니다. 24층이나 25층에서 중단한 탐사는 그대로 이어갈 수 있습니다.
 
 도중에 종료했다면 **탐사 계속**으로 같은 탐사자가 마지막 층 입구에서 다시 시작합니다. 그 층에서 진행 중이던 조사는 초기화됩니다. 탑승표에서 다른 출발층을 선택하고 승차하면 진행 중인 탐사는 끝납니다.
 
