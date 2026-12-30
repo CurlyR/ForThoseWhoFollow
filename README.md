@@ -6,13 +6,13 @@
 
 1인칭 공포 로그라이트 **FOR THOSE WHO FOLLOW**의 25층 테스트 빌드입니다. 25층에서 새벽의 종자를 찾아 1층의 문을 열어 주세요. 올라갈 때 혼자였던 승강기에는 돌아올 때 몇 명이 타고 있을까요?
 
-**[Windows 64비트 테스트 빌드 다운로드](https://github.com/CurlyR/ForThoseWhoFollow/releases/download/v0.7.1/ForThoseWhoFollow-Win64.zip)** · [업데이트 내역](https://github.com/CurlyR/ForThoseWhoFollow/releases)
+**[Windows 64비트 테스트 빌드 다운로드](https://github.com/CurlyR/ForThoseWhoFollow/releases/download/v0.8.0/ForThoseWhoFollow-Win64.zip)** · [업데이트 내역](https://github.com/CurlyR/ForThoseWhoFollow/releases)
 
 시작 화면 하단과 환경 설정에서 **한국어 · English · 日本語**를 선택할 수 있습니다.
 
-**English**  Extract the whole archive, run `ForThoseWhoFollow.exe` and choose English on the title screen. Reach floor 25 and bring the seed home. Use Tab in Inheritance to buy express passes in order after visiting each stop. The last pass is for 23F. A 24F pass converts to 23F and a 25F pass returns 10 points. You can still resume a trip on 24F or 25F.
+**English**  Extract the whole archive, run `ForThoseWhoFollow.exe` and choose English on the title screen. Reach floor 25 and bring the seed home. Use Tab in Inheritance to buy express passes in order after visiting each stop. The last pass is for 23F. A 24F pass converts to 23F and a 25F pass returns 10 points. You can still resume a trip on 24F or 25F. Tap M to toggle the map and R to show your best route. Look at writing in the lift and press Q to read it. Missing a lift event costs one life, even if you miss both prompts.
 
-**日本語**  ZIPをすべて展開し、`ForThoseWhoFollow.exe` を起動してください。タイトル画面下部で日本語を選べます。25階で種を見つけ、1階に持ち帰ってください。「記憶の継承」で Tab を押すと、到達した階の直通許可を順番に解放できます。直通は23階までです。旧24階の許可は23階用に切り替わり、25階の許可は記憶10点が戻ります。24・25階で中断した探索はそのまま再開できます。
+**日本語**  ZIPをすべて展開し、`ForThoseWhoFollow.exe` を起動してください。タイトル画面下部で日本語を選べます。25階で種を見つけ、1階に持ち帰ってください。「記憶の継承」で Tab を押すと、到達した階の直通許可を順番に解放できます。直通は23階までです。旧24階の許可は23階用に切り替わり、25階の許可は記憶10点が戻ります。24・25階で中断した探索はそのまま再開できます。M で地図を開閉し、R で最短経路を表示します。壁の文字に視線を向けて Q で読めます。昇降中の合図を一つでも逃すと、イベントごとにライフが一つ減ります。
 
 ## 시작하기
 
@@ -20,12 +20,16 @@ ZIP을 모두 풀고 `ForThoseWhoFollow/ForThoseWhoFollow.exe`를 실행하세�
 
 **탐사 시작**에서 탑승표에 이름을 적고 1층 승강기에서 **E**를 누르세요. 같은 층은 복도로 이어집니다. 조사 순서에 따라 소요 시간이 달라집니다.
 
+물건의 어느 부분을 바라보느냐에 따라 E로 할 수 있는 일이 달라집니다. 승강기 벽에 글이 남아 있다면 글을 바라보세요. 화면 가운데 Q가 먼저 표시됩니다. M으로 연 약도는 손을 떼도 유지됩니다. R로 기록을 살펴보고 M이나 Esc로 닫으세요. 약도를 보는 동안에도 시간은 흐릅니다.
+
+4층을 떠날 때부터 상행 중 다섯 차례 짧은 사건이 발생합니다. 화면에 나타나는 두 입력을 한 번씩 누르세요. 놓친 입력이 한 개든 두 개든 사건당 생명 하나를 잃습니다. 생명이 남으면 다음 층에 도착하고, 마지막 생명을 잃으면 출발층에 기록을 남깁니다.
+
 | 조작 | 기능 |
 | --- | --- |
 | WASD · 마우스 | 이동 · 시점 |
-| Shift · Space | 달리기 · 숨 참기 |
+| Shift | 달리기 |
 | F · E | 손전등 · 상호작용 |
-| M 누르고 있기 | 위치 확인 · 약도 |
+| M | 위치 · 약도 열기와 닫기 |
 | 약도에서 R | 같은 조건에서 가장 빨리 통과한 경로 표시 · 숨기기 |
 | Q | 승강기 벽의 글 읽기 · 닫기 |
 | 벽을 읽을 때 A / D · 휠 | 예전 글과 답글 넘기기 |
