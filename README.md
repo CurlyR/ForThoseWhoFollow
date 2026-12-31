@@ -6,7 +6,7 @@
 
 1인칭 공포 로그라이트 **FOR THOSE WHO FOLLOW**의 25층 테스트 빌드입니다. 25층에서 새벽의 종자를 찾아 1층의 문을 열어 주세요. 올라갈 때 혼자였던 승강기에는 돌아올 때 몇 명이 타고 있을까요?
 
-**[Windows 64비트 테스트 빌드 다운로드](https://github.com/CurlyR/ForThoseWhoFollow/releases/download/v0.12.0/ForThoseWhoFollow-Win64.zip)** · [업데이트 내역](https://github.com/CurlyR/ForThoseWhoFollow/releases)
+**[Windows 64비트 테스트 빌드 다운로드](https://github.com/CurlyR/ForThoseWhoFollow/releases/download/v0.12.1/ForThoseWhoFollow-Win64.zip)** · [업데이트 내역](https://github.com/CurlyR/ForThoseWhoFollow/releases)
 
 시작 화면 하단과 환경 설정에서 **한국어 · English · 日本語**를 선택할 수 있습니다.
 
