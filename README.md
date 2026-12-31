@@ -6,13 +6,13 @@
 
 1인칭 공포 로그라이트 **FOR THOSE WHO FOLLOW**의 25층 테스트 빌드입니다. 25층에서 새벽의 종자를 찾아 1층의 문을 열어 주세요. 올라갈 때 혼자였던 승강기에는 돌아올 때 몇 명이 타고 있을까요?
 
-**[Windows 64비트 테스트 빌드 다운로드](https://github.com/CurlyR/ForThoseWhoFollow/releases/download/v0.11.0/ForThoseWhoFollow-Win64.zip)** · [업데이트 내역](https://github.com/CurlyR/ForThoseWhoFollow/releases)
+**[Windows 64비트 테스트 빌드 다운로드](https://github.com/CurlyR/ForThoseWhoFollow/releases/download/v0.12.0/ForThoseWhoFollow-Win64.zip)** · [업데이트 내역](https://github.com/CurlyR/ForThoseWhoFollow/releases)
 
 시작 화면 하단과 환경 설정에서 **한국어 · English · 日本語**를 선택할 수 있습니다.
 
-**English**  Extract the whole archive, run `ForThoseWhoFollow.exe` and choose English on the title screen. Reach floor 25 and bring the seed home. Use Tab in Inheritance to buy express passes in order after visiting each stop. The last pass is for 23F. A 24F pass converts to 23F and a 25F pass returns 10 points. You can still resume a trip on 24F or 25F. Tap M to toggle the map and R to show your best route. Look at writing in the lift and press Q to read it. Missing a lift event costs one life, even if you miss both prompts. Some shutters have a bolt on one side. Press E to open them. Old routes are hidden on the new maps.
+**English**  Extract the whole archive, run `ForThoseWhoFollow.exe` and choose English on the title screen. Reach floor 25 and bring the seed home. Inheritance shows nine skills and eight express passes together. Pick with the mouse or arrows and confirm with Enter. Tab jumps to the next pass or back to the last skill. Buy passes in order after visiting each stop. The last pass is for 23F. A 24F pass converts to 23F and a 25F pass returns 10 points. You can still resume a trip on 24F or 25F. Tap M to toggle the map and R to show your best route. Look at writing in the lift and press Q to read it. Missing a lift event costs one life, even if you miss both prompts. Some shutters have a bolt on one side. Press E to open them. Old routes are hidden on the new maps.
 
-**日本語**  ZIPをすべて展開し、`ForThoseWhoFollow.exe` を起動してください。タイトル画面下部で日本語を選べます。25階で種を見つけ、1階に持ち帰ってください。「記憶の継承」で Tab を押すと、到達した階の直通許可を順番に解放できます。直通は23階までです。旧24階の許可は23階用に切り替わり、25階の許可は記憶10点が戻ります。24・25階で中断した探索はそのまま再開できます。M で地図を開閉し、R で最短経路を表示します。壁の文字に視線を向けて Q で読めます。昇降中の合図を一つでも逃すと、イベントごとにライフが一つ減ります。片側にかんぬきがあるシャッターは E で開きます。新しい地図に旧版の経路は表示されません。
+**日本語**  ZIPをすべて展開し、`ForThoseWhoFollow.exe` を起動してください。タイトル画面下部で日本語を選べます。25階で種を見つけ、1階に持ち帰ってください。「記憶の継承」では能力9種と直通許可8枚を一度に確認できます。マウスまたは矢印で選び、Enter で購入します。Tab で次の許可と直前に選んだ能力を行き来できます。直通許可は到達した階まで順番に解放できます。直通は23階までです。旧24階の許可は23階用に切り替わり、25階の許可は記憶10点が戻ります。24・25階で中断した探索はそのまま再開できます。M で地図を開閉し、R で最短経路を表示します。壁の文字に視線を向けて Q で読めます。昇降中の合図を一つでも逃すと、イベントごとにライフが一つ減ります。片側にかんぬきがあるシャッターは E で開きます。新しい地図に旧版の経路は表示されません。
 
 ## 시작하기
 
@@ -39,7 +39,7 @@ ZIP을 모두 풀고 `ForThoseWhoFollow/ForThoseWhoFollow.exe`를 실행하세�
 | Tab | 수칙서와 병동 기록 |
 | 공책에서 Q · A / D | 기억과 마지막 쪽지 전환 · 넘기기 |
 | 공책에서 좌우 방향키 · 휠 | 수칙과 병동 기록 넘기기 |
-| 기억 계승에서 Tab · 방향키 · Enter | 능력과 직행 허가 전환 · 선택 · 구매 |
+| 기억 계승에서 마우스 · 방향키 또는 WASD · Enter | 노드 선택 후 오른쪽 서명란 클릭 또는 Enter로 구매 |
 | 탑승표의 화살표 또는 Page Up · Page Down | 출발층 변경 · 이어하기 선택 |
 | Esc | 닫기 · 일시 정지 · 설정 |
 
@@ -47,7 +47,7 @@ ZIP을 모두 풀고 `ForThoseWhoFollow/ForThoseWhoFollow.exe`를 실행하세�
 
 탐사자는 겪은 일을 승강기 세 벽에 자동으로 남깁니다. 쓰러지기 직전의 경고도, 후임이 선임의 글을 읽고 그 층을 통과할 때 남기는 답장도 다음 탐사로 이어집니다.
 
-사망한 탐사자가 도달한 최고 층만큼 기억을 받습니다. 최소 2점입니다. **기억 계승**에서 손전등·발걸음·호흡을 각각 세 단계까지 키울 수 있습니다. 무슨 능력에 누구의 기억을 썼는지 공책에서 확인할 수 있습니다.
+사망한 탐사자가 도달한 최고 층만큼 기억을 받습니다. 최소 2점입니다. **기억 계승**에서 손전등·발걸음·호흡을 각각 세 단계까지 키울 수 있습니다. 능력 9개와 직행 허가 8개가 한 화면에 표시됩니다. 붉은 핀은 열린 항목, 자물쇠는 잠긴 항목, 체크는 구매한 항목입니다. Tab으로 다음 직행 허가와 직전에 선택한 능력 사이를 오갈 수 있습니다. 두 종류 모두 같은 기억 점수를 씁니다. 공책에는 누가 어떤 능력을 남겼는지 기록됩니다.
 
 ### 직행 허가와 이어하기
 
