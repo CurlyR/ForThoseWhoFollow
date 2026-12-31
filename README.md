@@ -6,7 +6,7 @@
 
 1인칭 공포 로그라이트 **FOR THOSE WHO FOLLOW**의 25층 테스트 빌드입니다. 25층에서 새벽의 종자를 찾아 1층의 문을 열어 주세요. 올라갈 때 혼자였던 승강기에는 돌아올 때 몇 명이 타고 있을까요?
 
-**[Windows 64비트 테스트 빌드 다운로드](https://github.com/CurlyR/ForThoseWhoFollow/releases/download/v0.12.3/ForThoseWhoFollow-Win64.zip)** · [업데이트 내역](https://github.com/CurlyR/ForThoseWhoFollow/releases)
+**[Windows 64비트 테스트 빌드 다운로드](https://github.com/CurlyR/ForThoseWhoFollow/releases/download/v0.12.4/ForThoseWhoFollow-Win64.zip)** · [업데이트 내역](https://github.com/CurlyR/ForThoseWhoFollow/releases)
 
 시작 화면 하단과 환경 설정에서 **한국어 · English · 日本語**를 선택할 수 있습니다.
 
@@ -34,7 +34,7 @@ ZIP을 모두 풀고 `ForThoseWhoFollow/ForThoseWhoFollow.exe`를 실행하세�
 | M | 위치 · 약도 열기와 닫기 |
 | 약도에서 R | 같은 조건에서 가장 빨리 통과한 경로 표시 · 숨기기 |
 | Q | 승강기 벽의 글 읽기 · 닫기 |
-| 벽을 읽을 때 A / D · 휠 | 예전 글과 답글 넘기기 |
+| 벽을 읽을 때 A / D · 휠 | 예전 글과 단서, 답글 넘기기 |
 | 벽을 읽을 때 E | 공책으로 옮기기 |
 | Tab | 수칙서와 병동 기록 |
 | 공책에서 Q · A / D | 기억과 마지막 쪽지 전환 · 넘기기 |
@@ -45,7 +45,7 @@ ZIP을 모두 풀고 `ForThoseWhoFollow/ForThoseWhoFollow.exe`를 실행하세�
 
 ## 먼저 온 사람들
 
-탐사자는 겪은 일을 승강기 세 벽에 자동으로 남깁니다. 쓰러지기 직전의 경고도, 후임이 선임의 글을 읽고 그 층을 통과할 때 남기는 답장도 다음 탐사로 이어집니다.
+같은 층에서 같은 일을 겪고 숨진 탐사자는 처음 남겨진 경고 아래에 짧은 단서와 이름을 덧씁니다. 벽에는 최근 단서 두 줄과 살아남은 사람이 보낸 답장이 보입니다. 글을 향해 Q를 누르면 시선이 그쪽으로 이동합니다. A와 D 또는 휠로 지난 답글을 넘기고 Q로 돌아오세요.
 
 사망한 탐사자가 도달한 최고 층만큼 기억을 받습니다. 최소 2점입니다. **기억 계승**에서 손전등·발걸음·호흡을 각각 세 단계까지 키울 수 있습니다. 능력 9개와 직행 허가 8개가 한 화면에 표시됩니다. 붉은 핀은 열린 항목, 자물쇠는 잠긴 항목, 체크는 구매한 항목입니다. Tab으로 다음 직행 허가와 직전에 선택한 능력 사이를 오갈 수 있습니다. 두 종류 모두 같은 기억 점수를 씁니다. 공책에는 누가 어떤 능력을 남겼는지 기록됩니다.
 
