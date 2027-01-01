@@ -6,41 +6,35 @@
 
 1인칭 공포 로그라이트 **FOR THOSE WHO FOLLOW US**의 25층 테스트 빌드입니다. 25층에서 새벽의 종자를 찾아 1층의 문을 열어 주세요. 올라갈 때 혼자였던 승강기에는 돌아올 때 몇 명이 타고 있을까요?
 
-**[Windows 64비트 v0.12.9 다운로드](https://github.com/CurlyR/ForThoseWhoFollow/releases/download/v0.12.9/ForThoseWhoFollowUs-Win64.zip)** · [업데이트 내역](https://github.com/CurlyR/ForThoseWhoFollow/releases)
+**[Windows 64비트 v0.12.14 다운로드](https://github.com/CurlyR/ForThoseWhoFollow/releases/download/v0.12.14/ForThoseWhoFollowUs-Win64.zip)** · [업데이트 내역](https://github.com/CurlyR/ForThoseWhoFollow/releases)
 
-**For Those Who Follow**가 이번 버전부터 **For Those Who Follow Us**로 이름을 바꿨습니다. ZIP을 새 폴더에 모두 풀고 `ForThoseWhoFollowUs.exe`를 실행하세요.
+ZIP을 새 폴더에 모두 풀고 `ForThoseWhoFollowUs.exe`를 실행하세요. 시작 화면 하단과 환경 설정에서 **한국어 · English · 日本語**를 선택할 수 있습니다.
 
-같은 Windows 계정에서 이전 버전을 플레이했다면 첫 실행 때 탐사 기록과 게임 설정을 가져옵니다. 이전 파일은 그대로 남고, 이후 두 버전의 진행은 따로 저장됩니다.
-
-시작 화면 하단과 환경 설정에서 **한국어 · English · 日本語**를 선택할 수 있습니다.
+v0.12.9의 탐사 기록과 계승한 능력은 그대로 이어집니다. 예전 제목 **For Those Who Follow**로만 플레이했다면 같은 Windows 계정에서 처음 실행할 때 기록과 설정을 가져옵니다. 이전 제목의 원본 파일은 그대로 남습니다.
 
 <details>
 <summary>English · How to play</summary>
 
-Extract the whole archive, run `ForThoseWhoFollowUs.exe` and choose English on the title screen. On first launch, the game copies saves and settings from the previous title on this Windows account. The original files stay intact.
+Extract the whole archive into a new folder, run `ForThoseWhoFollowUs.exe` and choose English on the title screen. Your progress from v0.12.9 carries over. If you only played under the old title, the first launch copies your local records and settings.
 
-Reach floor 25 and bring the seed home. Press Tab for the field guide and Esc for your current objective. Continue resumes at the last landing. New expedition asks before replacing a saved trip.
+Reach floor 25 and bring the seed home. Press `E` in the lift to start. Check your notebook with `Tab` and the map with `M`. Until you clear 2F, each new note pauses the chase. Press `Tab` to read it, then `Tab` or `Esc` to close it. Hold `Ctrl` to walk quietly. Break line of sight before hiding. In the lift, press each outlined key within 1.5 seconds.
 
-From your second death onward, R skips the farewell to the record. Press R on the record to start a new ticket at 1F. Select a pass manually to ride express. Audio settings include separate effects, ambience and music levels and an option to soften loud impacts. Press Enter to skip signing the ledger on a new trip. Look at the book on the lobby desk and use E to open or close it.
+Puzzle answers and notes persist after death. Collect keys and name tags again. Each new explorer starts on 1F. Once you’ve reached 3F, use `E` in the 1F lift on your next trip to choose a floor you’ve reached. **Continue** resumes a living explorer’s trip at the last landing.
 
-Inheritance shows nine skills and eight express passes together. Pick with the mouse or arrows and confirm with Enter. Tab jumps to the next pass or back to the last skill. Buy passes in order after visiting each stop. The last pass is for 23F. A 24F pass converts to 23F and a 25F pass returns 10 points. You can still resume a trip on 24F or 25F.
-
-Hold Ctrl to walk softly or close a locker quietly. Break line of sight before you hide. A recording you finished can lure a pursuer once, even after power returns. Tap M to toggle the map and R to show your best route. Look at writing in the lift and press Q to read it. Missing a lift event costs one life, even if you miss both prompts. Some shutters have a bolt on one side. Press E to open them. Old routes are hidden on the new maps.
+Inheritance has 18 skills. Press `Q` or `E` to choose a page. Once you learn the relevant skills, press `G` to place a delayed decoy or hold the right mouse button to look back while running. Old express passes are refunded automatically.
 
 </details>
 
 <details>
 <summary>日本語 · 遊び方</summary>
 
-ZIPをすべて展開し、`ForThoseWhoFollowUs.exe` を起動してください。タイトル画面下部で日本語を選べます。初回起動時に、同じWindowsアカウントの旧タイトルの記録と設定を引き継ぎます。元のファイルはそのまま残ります。
+ZIPを新しいフォルダーにすべて展開し、`ForThoseWhoFollowUs.exe` を起動してください。タイトル画面下部で日本語を選べます。v0.12.9 の記録はそのまま引き継がれます。旧タイトルだけを遊んだ方は、初回起動時に同じ Windows アカウントの記録と設定がコピーされます。
 
-25階で種を見つけ、1階に持ち帰ってください。Tab で手帳、Esc で現在の目標を確認できます。「探索再開」で最後に到着した階から再開できます。「新しい探索」は乗車前に確認が出ます。
+25階で種を見つけ、1階に持ち帰ってください。昇降機で `E` を押すと出発します。`Tab` で手帳、`M` で地図を開けます。初めて2階を通過するまでは、新しい手がかりを得るたびに追跡が止まります。`Tab` で手帳を読み、もう一度 `Tab` を押すか `Esc` で閉じてください。`Ctrl` を押しながら歩くと足音を抑えられます。追手の視界から外れてから隠れましょう。昇降機では枠の付いたキーを1.5秒以内に押してください。
 
-2回目の死亡から R で最後の記録までスキップできます。記録画面で R を押すと次の探索者の乗車券が開きます。出発は毎回1階です。直行する場合は出発階を選んでください。設定では効果音、環境音、音楽の音量を個別に調節でき、大きな効果音を抑えることもできます。新しい探索の署名演出は Enter でスキップできます。1階の受付で台帳を見ながら E を押すと開閉できます。
+死亡後も謎の答えと見つけた手がかりは残ります。鍵や名札はもう一度集めてください。新しい探索者は毎回1階から出発します。3階に到達すると、次の探索から1階の昇降機で `E` を押して到達済みの階を選べます。「探索再開」では生存中の探索者が最後に到着した階から再開します。
 
-「記憶の継承」では能力9種と直通許可8枚を一度に確認できます。マウスまたは矢印で選び、Enter で購入します。Tab で次の許可と直前に選んだ能力を行き来できます。直通許可は到達した階まで順番に解放できます。直通は23階までです。旧24階の許可は23階用に切り替わり、25階の許可は記憶10点が戻ります。24・25階で中断した探索はそのまま再開できます。
-
-Ctrl を押しながら移動すると足音を抑えられます。ロッカーは視界から逃れてから Ctrl と E で静かに閉めてください。聞き終えた録音は電源復旧後も一度ずつ再生し、追手を誘えます。M で地図を開閉し、R で最短経路を表示します。壁の文字に視線を向けて Q で読めます。昇降中の合図を一つでも逃すと、イベントごとにライフが一つ減ります。片側にかんぬきがあるシャッターは E で開きます。新しい地図に旧版の経路は表示されません。
+「記憶の継承」では `Q` と `E` でページを切り替え、合計18種類の能力を習得できます。対応する能力を習得すると、`G` で囮を置いたり、走りながらマウスの右ボタンを長押しして振り返ったりできます。直通許可に使った記憶は自動で戻ります。
 
 </details>
 
@@ -50,24 +44,38 @@ Ctrl を押しながら移動すると足音を抑えられます。ロッカー
 
 **탐사 시작**에서 탑승표에 이름을 적고 1층 승강기에서 **E**를 누르세요. Tab으로 공책을 펼치면 임무와 조작을 볼 수 있습니다. 일시정지 화면에는 지금 해야 할 일이 표시됩니다. 승강기를 타고 이동하거나 신호가 뜬 상태에서도 창을 전환하면 일시 정지됩니다.
 
-새 탐사에서는 접수대 장부에 이름이 적힙니다. Enter로 건너뛸 수 있고 이어하기에서는 생략됩니다. 1층 접수대에서 장부를 바라보고 E를 누르면 이번 탐사자와 앞선 최대 여덟 명의 이름을 읽을 수 있습니다. 다시 E를 누르거나 자리를 뜨면 장부를 덮습니다.
+새 탐사에서 서명을 마치면 승강기 벽에 보이는 글 중 아직 옮겨 적지 않은 전언 한 건을 자동으로 공책에 적습니다. Enter로 연출을 건너뛰어도 글은 남습니다. 이어하기에서는 이 과정을 생략합니다. 1층 접수대의 장부를 펼치면 앞서 다녀간 탐사자들의 이름을 볼 수 있습니다.
 
-물건의 어느 부분을 바라보느냐에 따라 E로 할 수 있는 일이 달라집니다. 승강기 벽에 글이 남아 있다면 글을 바라보세요. 화면 가운데 Q가 먼저 표시됩니다. M으로 연 약도는 손을 떼도 유지됩니다. R로 기록을 살펴보고 M이나 Esc로 닫으세요. 약도를 보는 동안에도 시간은 흐릅니다. 화살표는 내가 보는 방향, 초록 선은 지금까지 걸어온 길입니다. 병동에서는 응급실 당직표를 읽으면 열쇠 인계처에 표시가 남습니다.
+탐사 중에는 목표나 단서 한 줄이 왼쪽 위에 남습니다. 약도를 닫거나 옷장에 숨어도 확인할 수 있습니다. M으로 약도를 펼치고 Esc로 닫습니다. 약도가 닫혀 있을 때 Esc를 누르면 일시 정지됩니다.
 
-Ctrl을 누른 채 걸으면 속도가 느려지고 발소리가 작아집니다. 병동에서는 모퉁이를 돌아 시선을 끊은 뒤 옷장 앞에서 Ctrl과 E를 함께 눌러 보세요. 구두 소리가 멎어도 아직 문 앞에 서 있을 수 있습니다.
+승강기 벽의 다른 글은 Q로 읽을 수 있습니다. 약도에서 작은 화살촉은 내가 바라보는 방향, 초록 선은 지나온 길, 빗금은 통행이 막힌 곳입니다. R로 예전 동선을 살펴보고 M이나 Esc로 닫으세요. 약도를 보는 동안에도 시간은 흐릅니다.
+
+재도전해도 퍼즐의 답과 이전에 확인한 단서는 남습니다. 열쇠와 명찰 등 소지품은 다시 챙겨야 합니다.
+
+2층을 처음 통과할 때까지 새 단서나 수칙을 얻으면 탐사가 잠시 멈춥니다. Tab으로 해당 쪽을 열고, 다시 Tab이나 Esc로 덮으세요. 읽는 동안 호출벨과 간호사의 움직임도 멈춥니다.
+
+앞선 탐사자가 숨진 층에서 Tab을 누르면 ‘이 층의 수칙’이 펼쳐집니다. 같은 구역의 약도(M)에 그 사람의 마지막 걸음이 남습니다. 수칙을 읽고 처음으로 무사히 지나면 그 옆에 내 이름이 적힙니다. 1층에서는 ‘이어 쓴 수칙’ 책갈피로 지난 기록을 다시 펼칠 수 있습니다. 사망 연출을 건너뛰어도 ‘마지막 단서’에 기록은 남습니다.
 
 <details>
-<summary>상층에서 막혔을 때 읽을 단서</summary>
+<summary>병동과 폐교, 상층에서 막혔을 때 읽을 단서</summary>
+
+2층 병동에서는 인계 기록에 주목하세요. 한 번 확인한 열쇠 인계처는 다음 탐사에서도 같습니다. 멀리서 호출벨에 답하는 소리가 들리면 자리를 피하는 편이 좋습니다.
+
+3층 폐교에서 이름이 지워진 학생을 찾습니다. 약도를 펼치면 직접 조사한 기록과 가지고 있는 명찰이나 출석증을 대조할 수 있습니다. 방송 중에는 누구의 이름이 불리는지 잘 들으세요.
+
+조사에 성공하면 짧은 확인음이 들립니다. 승강기에서 두 번의 신호가 나오면 테두리가 표시된 키를 한 번씩 누르세요. 각 신호의 입력 시간은 1.5초입니다.
+
+Ctrl을 누른 채 걸으면 속도가 느려지고 발소리가 작아집니다. 병동에서는 모퉁이를 돌아 시선을 끊은 뒤 옷장 앞에서 Ctrl과 E를 함께 눌러 보세요. 구두 소리가 멎어도 아직 문 앞에 서 있을 수 있습니다.
 
 무성 극장에서는 영사기를 보며 천천히 물러설 수 있습니다. 새벽 대합실에서는 첫 전언을 들은 뒤 다음 목소리를 들으며 걸어도 됩니다. 궤도 정거장에서는 밸브를 겨눈 채 E를 길게 눌러 보세요.
 
 녹음이 남은 층에서는 끝까지 들은 녹음을 한 번씩 다시 틀 수 있습니다. 승강기가 움직일 수 있게 된 뒤에도 재생할 수 있으니, 돌아올 길을 생각해 하나쯤 남겨 두세요.
 
-일부 셔터에는 한쪽에만 빗장이 있습니다. 그쪽에서 E로 열면 이번 방문 동안 양방향으로 지나갈 수 있습니다. 뒤쫓는 것도 같은 길을 씁니다. 기존 탐사 기록과 직행 허가는 유지되며 R에는 새 평면에서 통과한 경로부터 표시됩니다.
+일부 셔터에는 한쪽에만 빗장이 있습니다. 그쪽에서 E로 열면 이번 방문 동안 양방향으로 지나갈 수 있습니다. 뒤쫓는 것도 같은 길을 씁니다. R을 누르면 현재 평면에서 기록한 동선만 표시됩니다.
 
 </details>
 
-4층을 떠날 때부터 상행 중 다섯 차례 짧은 사건이 발생합니다. 테두리가 있는 키가 나타날 때마다 한 번씩 누르세요. 첫 입력에 성공하면 다음 키가 미리 보입니다. 테두리가 생길 때까지 기다리세요. 놓친 입력이 한 개든 두 개든 사건당 생명 하나를 잃습니다. 생명이 남으면 다음 층에 도착하고, 마지막 생명을 잃으면 출발층에 기록을 남깁니다. 6~24층에서 추격자에게 잡혀도 생명이 남았다면 그 틈에 거리를 벌리세요.
+4층부터 상행 중 다섯 구간에서 짧은 사건이 발생합니다. 직행으로 건너뛴 구간은 제외됩니다. 테두리가 있는 키가 나타날 때마다 한 번씩 누르세요. 첫 입력에 성공하면 다음 키가 미리 보입니다. 테두리가 생길 때까지 기다리세요. 신호를 놓치면 사건당 생명 하나를 잃습니다. ‘맞잡은 손’을 지니고 신호 하나만 놓치면 한 번 보호받습니다. 생명이 남으면 다음 층에 도착하고, 마지막 생명을 잃으면 출발층에 기록을 남깁니다. 6~24층에서 추격자에게 잡혀도 생명이 남았다면 그 틈에 거리를 벌리세요.
 
 | 조작 | 기능 |
 | --- | --- |
@@ -75,35 +83,43 @@ Ctrl을 누른 채 걸으면 속도가 느려지고 발소리가 작아집니다
 | Shift | 달리기 |
 | Ctrl 누르기 | 조용히 걷기 · 옷장 문 조용히 닫기 |
 | F · E | 손전등 · 상호작용 |
-| M | 위치 · 약도 열기와 닫기 |
+| M | 위치 · 약도와 기록 열기와 닫기 |
 | 약도에서 R | 같은 조건에서 가장 빨리 통과한 경로 표시 · 숨기기 |
 | Q | 승강기 벽의 글 읽기 · 닫기 |
 | 벽을 읽을 때 A / D · 휠 | 예전 글과 단서, 답글 넘기기 |
 | 벽을 읽을 때 E | 공책으로 옮기기 |
-| Tab | 첫 탐사 안내 · 수칙서와 병동 기록 |
+| Tab | 수칙서 · 이 층의 수칙 · 병동 기록 · 마지막 단서 |
 | 공책에서 Q · A / D | 기억과 마지막 쪽지 전환 · 넘기기 |
 | 공책에서 좌우 방향키 · 휠 | 수칙과 병동 기록 넘기기 |
+| 기억 계승에서 Q · E · Tab | 기초 · 생존 · 다음 카드 |
+| G · 마우스 오른쪽 버튼 길게 | 능력 습득 후 미끼 설치 · 뒤돌아보기 |
 | 기억 계승에서 마우스 · 방향키 또는 WASD · Enter | 노드 선택 후 오른쪽 서명란 클릭 또는 Enter로 구매 |
-| 탑승표의 화살표 또는 Page Up · Page Down | 새 탐사의 출발층 변경 |
+| 1층 승강기 안에서 E | 방향키·휠·클릭으로 층 선택, Page Up 최고층, Page Down 2층, E·Enter 출발, Esc 취소 |
 | Esc | 닫기 · 일시 정지 · 설정 |
-| 두 번째 사망부터 R | 마지막 기록까지 건너뛰기 |
-| 마지막 기록에서 Enter · R | 기억 계승 · 다음 탐사자의 탑승표 열기 |
+| 사망 연출에서 Enter | 장면 건너뛰기 · 두 번째 사망부터 마지막 기록으로 |
+| 마지막 기록에서 방향키 · Enter | 기억 계승 · 등록소 · 다음 탑승표 중 선택 |
 | 설정에서 위아래 · 좌우 · Enter | 항목 이동 · 값 조절 · 선택 |
 
 ## 먼저 온 사람들
 
 같은 층에서 같은 일을 겪고 숨진 탐사자는 처음 남겨진 경고 아래에 짧은 단서와 이름을 덧씁니다. 벽에는 최근 단서 두 줄과 살아남은 사람이 보낸 답장이 보입니다. 글을 향해 Q를 누르면 시선이 그쪽으로 이동합니다. A와 D 또는 휠로 지난 답글을 넘기고 Q로 돌아오세요.
 
-사망한 탐사자가 도달한 최고 층만큼 기억을 받습니다. 최소 2점입니다. **기억 계승**에서 손전등·발걸음·호흡을 각각 세 단계까지 키울 수 있습니다. 능력 9개와 직행 허가 8개가 한 화면에 표시됩니다. 붉은 핀은 열린 항목, 자물쇠는 잠긴 항목, 체크는 구매한 항목입니다. Tab으로 다음 직행 허가와 직전에 선택한 능력 사이를 오갈 수 있습니다. 두 종류 모두 같은 기억 점수를 씁니다. 공책에는 누가 어떤 능력을 남겼는지 기록됩니다.
+사망한 탐사자가 도달한 최고 층만큼 기억을 받습니다. 최소 2점입니다. **기억 계승**에서 Q로 기초, E로 생존을 펼칩니다. 두 쪽에 9개씩 총 18개 능력이 있습니다. Tab으로 다음 카드로 이동합니다. 수칙서에는 기억을 보탠 사람의 이름이 남습니다.
 
-### 직행 허가와 이어하기
+생존 능력은 각 열의 첫 카드부터 배울 수 있습니다.
 
-직행 허가는 **3 → 6 → 9 → 12 → 15 → 18 → 21 → 23층** 순서로 구매합니다. 해당 층에 직접 도달했고 앞의 허가를 모두 샀을 때만 열립니다. 첫 허가는 2점, 이후 한 단계마다 1점씩 더 들어 총 44점입니다. 사망하면 새 탐사자의 출발층은 1층입니다. 직행 허가를 쓰려면 탑승표에서 출발층을 직접 바꾸세요. 종자는 새 탐사자에게 넘어가지 않습니다.
+- 교란을 배우면 G로 미끼를 놓습니다. 3초 안에 시야를 벗어나세요. 2·3층 별관과 6~24층에서 추적자가 움직일 때 쓸 수 있습니다.
+- 직감을 배우면 오른쪽 마우스 버튼을 누른 채 뒤를 보며 달릴 수 있습니다. 더 배우면 추격자를 직접 봤을 때 숨을 아끼거나 어둠 속에서 심장 소리를 들을 수 있습니다.
+- 유산을 배우면 앞사람의 수칙을 읽은 뒤 약도에 남은 발자취를 따라갈 때 소리가 작아집니다. 다음 단계부터 × 지점에서 숨을 회복하고, 마지막 단계에서는 그곳에서 승강기 위기를 한 번 넘길 도움을 얻습니다.
 
-새 탐사자는 23층까지만 직행할 수 있습니다. 24층과 25층은 직접 올라가세요. 기존 24층 허가는 23층 허가로 바뀌고, 25층 허가를 샀다면 기억 10점을 돌려받습니다. 24층이나 25층에서 중단한 탐사는 그대로 이어갈 수 있습니다.
+### 승강기에서 목적층 고르기와 이어하기
+
+새 탐사는 매번 1층에서 시작합니다. 명부에 이름을 쓰고 승강기에 탄 뒤 E를 누르세요. 처음에는 바로 2층으로 올라갑니다. 3층에 도착한 적이 있으면 다음 탐사부터 조작반에서 2층부터 최고 도착 층까지 무료로 고를 수 있습니다.
+
+예를 들어 5층에서 사망했다면 다음 탐사에서는 5층까지 바로 갈 수 있습니다. 5층에서 6층으로 가던 중 사망해도 6층은 열리지 않습니다. 이전에 직행 허가에 쓴 기억은 한 번만 자동으로 돌려받습니다.
 
 2층에 처음 도착하면 이어갈 탐사가 저장됩니다. **탐사 계속**은 같은 이름과 방향으로 마지막 도착 층에서 재개합니다. 그 층의 조사는 처음부터 진행합니다. **새 탐사**를 고른 뒤 탑승을 확정하면 이전 여정은 끝나고 명부와 기억은 남습니다.
 
-같은 조건에서 처음 동선을 남기거나 최고 기록을 갱신하면 다음 층에 도착할 때 기록을 보여 줍니다. 두 번째 사망부터 R로 마지막 기록까지 건너뛸 수 있습니다. 마지막 기록에서 R을 누르면 기억을 쓰지 않고 다음 탐사자의 탑승표를 엽니다.
+같은 조건에서 처음 동선을 남기거나 최고 기록을 갱신하면 다음 층에 도착할 때 기록을 보여 줍니다. 마지막 기록에서 바로 재도전하려면 아래 방향키로 다음 탐사자 탑승표를 선택하고 Enter를 누르세요. 버튼을 클릭해도 됩니다.
 
 기록은 이 PC에 자동 저장됩니다. 저장할 수 없다는 안내가 뜨면 다른 실행 창과 저장 경로를 확인하세요. 기록 보호 중에는 원본을 덮어쓰지 않습니다. **탐사자 명부 → 플레이 기록 삭제**에서 영구 삭제를 확인하면 이 버전의 저장 파일과 백업이 지워집니다. 이전 버전의 기록은 다시 가져오지 않습니다. 언어와 환경 설정은 유지됩니다.
